@@ -4,7 +4,6 @@ import classNames from 'classnames';
 import { QAType } from '@/helpers/types';
 import { MarkdownRenderer } from '@/components/elements/MarkdownRenderer/MarkdownRenderer';
 import { FaChevronRight } from 'react-icons/fa';
-import { useSearchParams } from 'next/navigation';
 
 export const QnA: React.FC<{ data: QAType }> = ({ data }) => {
   const { id, heading, body, isCollapsed } = data;
@@ -93,7 +92,6 @@ export const QnA: React.FC<{ data: QAType }> = ({ data }) => {
 function useHashChange(
   callback: (hash: string, prevHash: string | null) => void,
 ) {
-  useSearchParams(); // needed to trigger re-render on hash change
   const previousHashRef = useRef<string | null>(null);
 
   useEffect(() => {
