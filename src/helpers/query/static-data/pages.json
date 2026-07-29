@@ -137,7 +137,7 @@
                 "buttons": [
                   {
                     "id": "dbd89a60-5da4-41a0-91d6-9f2e32f754ee",
-                    "href": "/clinic-services/#hlektrokardiografhma",
+                    "href": "/clinic-services/ilektrokardiografima",
                     "label": "Απαραίτητο μέρος της βασικής καρδιολογικής εξέτασης. Μέσω της καταγραφής της ηλεκτρικής δραστηριότητας της καρδιάς, αντλούνται ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -171,7 +171,7 @@
                 "buttons": [
                   {
                     "id": "dbd89a60-5da4-41a0-91d6-9f2e32f754ee",
-                    "href": "/clinic-services/#uperhxos-kardias-aortis",
+                    "href": "/clinic-services/triplex-kardias",
                     "label": "Υπέρηχος (triplex) καρδιάς & αορτής είναι η βασικότερη εξέταση που εκτιμά τη δομή και λειτουργία της καρδιάς, καθώς και της αορτής ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -205,7 +205,7 @@
                 "buttons": [
                   {
                     "id": "93b6ede0-e42d-4afb-91ce-dd8ee850e52d",
-                    "href": "/clinic-services/#holter-ruthmou",
+                    "href": "/clinic-services/holter-rythmou",
                     "label": "Συνεχόμενη καταγραφή ηλεκτροκαρδιογραφήματος για 24 ή 48 ώρες, μέσω μιας ειδικής μικρής συσκευής. Χρησιμοποιείται για τη διερεύνηση ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -239,7 +239,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#holter-pieshs",
+                    "href": "/clinic-services/holter-piesis",
                     "label": "Παρακολούθηση της αρτηριακής πίεσης για 24 ώρες. Πραγματοποιείται με ειδική μικρή συσκευή με περιχειρίδα που μετρά την ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -273,7 +273,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#dokimasia-kopwshs",
+                    "href": "/clinic-services/dokimasia-koposis",
                     "label": "Παρακολούθηση και καταγραφή του ηλεκτροκαρδιογραφήματος και της αρτηριακής πίεσης κατά τη διάρκεια φυσικής άσκησης ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -307,7 +307,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ep",
-                    "href": "/clinic-services/#eksetash-paidiwn",
+                    "href": "/clinic-services/kardiologiki-exetasi-paidion",
                     "label": "Η ιατρός αναλαμβάνει την εξέταση παιδιών όλων των ηλικιών, με δυνατότητα διενέργειας όλων των απαραίτητων ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -341,7 +341,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#proathlitikos-elegxos",
+                    "href": "/clinic-services/proathlitikos-elegchos",
                     "label": "Προαθλητικός έλεγχος ενηλίκων και παιδιών με κλινική εξέταση, ηλεκτροκαρδιογράφημα και τρίπλεξ καρδιάς (ή και ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -375,7 +375,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#proegcheirhtikos-elegxos",
+                    "href": "/clinic-services/proegcheiritikos-elegchos",
                     "label": "Προεγχειρητικός καρδιολογικός έλεγχος για την εκτίμηση της καρδιακής λειτουργίας και τη ρύθμιση των παραγόντων ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -409,7 +409,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#pistopoihtika-ygeias-bebaioseis-kepa",
+                    "href": "/clinic-services/pistopoiitika-ygeias",
                     "label": "Έκδοση πιστοποιητικών υγείας, βεβαιώσεων για εργασία, αθλητικές δραστηριότητες ή ΚΕΠΑ, σύμφωνα με τις ισχύουσες ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -443,7 +443,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#pathhseis-kai-symptwmata",
+                    "href": "/clinic-services/pathiseis-kai-symptomata",
                     "label": "Διαχείριση παθήσεων όπως υπέρταση, δυσλιπιδαιμία, στεφανιαία νόσος, αρρυθμίες, ανεύρυσμα αορτής, καρδιακή ανεπάρκεια, ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -477,7 +477,7 @@
                 "buttons": [
                   {
                     "id": "9ecbaad6-373d-4381-b121-7fc40c27f20b",
-                    "href": "/clinic-services/#suntagografhsh",
+                    "href": "/clinic-services/syntagografisi",
                     "label": "Συνταγογράφηση φαρμάκων και εξετάσεων μέσω Ε.Ο.Π.Υ.Υ.",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -512,7 +512,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#iatreio-diakophs-kapnismatos",
+                    "href": "/clinic-services/diakopi-kapnismatos",
                     "label": "Στόχος είναι αφενός να εξηγήσουμε στον ασθενή τα πολλαπλά οφέλη από τη διακοπή του καπνίσματος και αφετέρου να ...Πάτησε για να μάθεις περισσότερα",
                     "openNewTab": false,
                     "variant": "ghost",
@@ -546,7 +546,7 @@
                 "buttons": [
                   {
                     "id": "7a1954e0-bdcc-44bf-b699-6a7100d395ef",
-                    "href": "/clinic-services/#episkeyh-kat-oikon",
+                    "href": "/clinic-services/episkepsi-kat-oikon",
                     "label": "Δυνατότητα εξέτασης κατ'οίκον όπου μπορεί να διενεργηθεί ηλεκτροκαρδιογράφημα και υπέρηχος καρδιάς με φορητό εξοπλισμό ...Πάτησε για να μάθεις περισσότερα",
                     "variant": "ghost",
                     "withArrow": false,
