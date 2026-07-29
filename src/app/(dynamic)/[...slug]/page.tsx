@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { SectionMapping } from '@/components/sections/SectionMapping/SectionMapping';
 import { getPage } from '@/helpers/query/getPage';
-import { medicalWebPageJsonLd } from '@/helpers/jsonLd';
+import { breadcrumbJsonLd, medicalWebPageJsonLd } from '@/helpers/jsonLd';
 import pages from '@/helpers/query/static-data/pages.json';
 import { PageType } from '@/helpers/types';
 
@@ -28,6 +28,12 @@ export default async function Page({
   const isServicePage = url.startsWith('/clinic-services/');
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbJsonLd(data)),
+        }}
+      />
       {isServicePage && (
         <script
           type="application/ld+json"
