@@ -7,7 +7,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return pages
     .filter((page) => !page.seo?.noindex)
     .map((page) => ({
-      url: `${SITE_URL}${page.url}`,
+      // list the URL the page itself declares as canonical, so the sitemap
+      // and the <link rel="canonical"> can never disagree
+      url: page.seo?.canonicalUrl ?? `${SITE_URL}${page.url}`,
       lastModified: (pageDates as Record<string, string>)[page.url],
       changeFrequency: 'monthly' as const,
       priority: page.url === '/' ? 1 : 0.8,
