@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "assets/pr-screenshots": false
+    }
+  }
+}
