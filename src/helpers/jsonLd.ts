@@ -30,6 +30,32 @@ export const physicianJsonLd = {
   ...physician,
 };
 
+const SERVICES_URL = '/clinic-services';
+
+// page titles follow the "Dr Agapitou | <name>" pattern
+function pageName(title: string) {
+  return title.split('|').pop()?.trim() ?? title;
+}
+
+export function breadcrumbJsonLd(page: { title: string; url: string }) {
+  const trail = [{ name: 'Αρχική', url: '/' }];
+  if (page.url.startsWith(`${SERVICES_URL}/`)) {
+    trail.push({ name: 'Υπηρεσίες Ιατρείου', url: SERVICES_URL });
+  }
+  trail.push({ name: pageName(page.title), url: page.url });
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((crumb, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: crumb.name,
+      item: `${SITE_URL}${crumb.url}`,
+    })),
+  };
+}
+
 export function medicalWebPageJsonLd(page: {
   title: string;
   url: string;
@@ -39,8 +65,7 @@ export function medicalWebPageJsonLd(page: {
     canonicalUrl?: string | null;
   } | null;
 }) {
-  // page titles follow the "Dr Agapitou | <service>" pattern
-  const serviceName = page.title.split('|').pop()?.trim() ?? page.title;
+  const serviceName = pageName(page.title);
   return {
     '@context': 'https://schema.org',
     '@type': 'MedicalWebPage',
