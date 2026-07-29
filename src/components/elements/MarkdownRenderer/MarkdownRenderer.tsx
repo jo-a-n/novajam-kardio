@@ -46,7 +46,7 @@ export const MarkdownRenderer: React.FC<{
           </h6>
         ),
         ul: ({ children, ...props }) => (
-          <ul className="flex flex-wrap gap-x-10" {...props}>
+          <ul className="flex flex-wrap gap-x-10 ps-0" {...props}>
             {children}
           </ul>
         ),
@@ -56,13 +56,18 @@ export const MarkdownRenderer: React.FC<{
           }
           return (
             <li
-              className="relative list-none grow basis-full md:basis-5/12 min-w-fit"
+              className="relative list-none grow basis-full md:basis-5/12 min-w-fit ps-8"
               {...props}
             >
-              <IoCheckmarkSharp
-                className="absolute -left-6 -top-5 text-primary-500"
-                size={25}
-              />
+              {/* the checkmark sits in the item's own padding, centred on the
+                  first line. Sizes are in em so it tracks the text-size
+                  control in the accessibility panel. */}
+              <span
+                className="absolute start-0 top-0 flex h-[1.75em] items-center"
+                aria-hidden="true"
+              >
+                <IoCheckmarkSharp className="w-[1.4em] h-[1.4em] text-primary-500" />
+              </span>
               {children}
             </li>
           );
